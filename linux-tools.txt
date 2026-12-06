@@ -53,6 +53,11 @@
 
     Browsers
 
+        Title: Floorp
+        Description: Open-source, privacy-oriented web browser based Gecko. Offers built-in tracking protection, disabled telemetry by default, customizable UI, vertical tabs, workspaces, split-view browsing, web panels, and container-based browsing isolation. Supports Firefox and Chrome extensions, custom CSS, and end-to-end encrypted synchronization via Mozilla Sync.
+        URL: https://floorp.app
+        Tags: e2ee, mozilla, privacy
+
         Title: Midori
         Description: Open-source, privacy-focused, telemetry-free browser from Astian, Inc (Astian Foundation). Built on Gecko with built-in ad and tracker blocking, workspace-based tab organization, appearance customization, and support for Firefox add-ons.
         URL: https://astian.org/midori-browser
@@ -104,15 +109,35 @@
         URL: https://git-scm.com
         Tags: git
 
+        Title: Herdr
+        Description: Open-source terminal multiplexer and AI coding agent manager written in Rust, available as a TUI and desktop application. Supports parallel agent sessions, persistent workspaces, split panes, agent status monitoring, and inter-agent communication. Integrates with Claude Code, Codex, and other CLI-based agents, with remote access over SSH and Tailscale without relying on centralized cloud services.
+        URL: https://herdr.dev
+        Tags: ai, code, dev, terminal
+
+        Title: Hermes
+        Description: Open-source, self-hosted AI agent developed by Nous Research, combining agentic coding capabilities with autonomous task execution and personal assistant functionality. Available through CLI, TUI, and a dedicated desktop application. Supports code generation, refactoring, debugging, system administration, shell execution, browser automation, persistent memory, automatic skill generation, scheduled tasks, and parallel subagent execution. Can operate as an always-on agent with remote interaction through messaging platforms including Telegram, Discord, Slack, WhatsApp, Signal, and email. Supports cloud-based LLM providers and local inference backends via OpenAI-compatible APIs, enabling fully local operation without relying on cloud-based AI services.
+        URL: https://hermes-agent.nousresearch.com
+        Tags: ai, automation, code, dev, llm, sysadmin
+
         Title: Pycharm
         Description: Feature-rich Python IDE by JetBrains with advanced editing, debugging, and project management features. Offers a free Community edition for personal and open-source use.
         URL: https://www.jetbrains.com/pycharm/download
         Tags: code, dev, editor, ide, python
 
+        Title: Rea
+        Description: Open-source reverse engineering toolkit for analyzing applications, native binaries, JavaScript, Electron apps, .NET assemblies, and websites without access to their source code. Supports local analysis through CLI and MCP integration with AI coding agents such as Claude Code, Codex, and Cursor.
+        URL: https://github.com/morluto/rea
+        Tags: ai, code, dev
+
         Title: Rider
         Description: Powerful .NET and Unity IDE alternative to Visual Studio. Feature-rich and extensible, with full NuGet support and deep language tooling. Offers a free version for personal and open-source use, but collects anonymized usage data.
         URL: https://www.jetbrains.com/rider
         Tags: code, dev, dotnet, editor, ide, unity
+
+        Title: SkillSpecter
+        Description: Open-source security scanner developed by NVIDIA for auditing AI agent skills before installation. Combines static code analysis, YARA signatures, dependency vulnerability scanning, and optional LLM-based semantic analysis. Detects prompt injection, data exfiltration, privilege escalation, malicious code, supply-chain risks, memory poisoning, and MCP tool poisoning. Supports Claude Code, Codex, Gemini CLI, and MCP integrations. Can scan Git repositories, URLs, archives, local directories, and individual files. Provides risk scoring, vulnerability reports, and JSON, Markdown, and SARIF output for CI/CD integration. Supports standalone CLI and Docker-based execution without requiring an LLM provider.
+        URL: https://github.com/nvidia/skillspector
+        Tags: ai, code, dev, security
 
         Title: Sublime Merge
         Description: Git client with built-in merge conflict resolution, line-by-line staging, and syntax-highlighted diffs. Offers full Git command visibility, powerful history search, submodule management, and Git Flow support.
@@ -253,6 +278,11 @@
         URL: https://ferdium.org
         Tags: messaging, privacy
 
+        Title: Halloy
+        Description: Open-source IRC client written in Rust using the Iced GUI framework. Supports IRCv3, SASL authentication, TLS, multiple server connections, DCC file transfers, message history, customizable themes, and keyboard shortcuts. Features a modern, lightweight interface with split-pane layouts and TOML-based configuration.
+        URL: https://github.com/squidowl/halloy
+        Tags: irc, messaging
+
         Title: Session
         Description: Fully anonymous, end-to-end encrypted messaging app built on a decentralized network. Open-source, with no tracking, data collection, phone number, or email required. Metadata-resistant and privacy-focused by design.
         URL: https://getsession.org
@@ -275,10 +305,35 @@
         URL: https://grayjay.app
         Tags: audio, media, player, podcast, video
 
+        Title: Haruna
+        Description: Open-source media player developed by KDE, built on libmpv with a Qt-based interface. Supports a wide range of audio and video formats, hardware-accelerated decoding, online video playback through yt-dlp, subtitle customization, automatic playlist generation, seek bar previews, and automatic chapter skipping. Offers configurable keyboard shortcuts, mouse actions, custom mpv commands, and extensive UI customization.
+        URL: https://haruna.kde.org
+        Tags: audio, media, player, video
+
         Title: Kid3
         Description: Open-source audio tag editor supporting ID3, Vorbis, FLAC, MP4, Opus, and other formats. Provides batch editing, tag conversion, filename-to-tag tools, and cover art handling.
         URL: https://kid3.kde.org
         Tags: audio, media
+
+        Title: MKVToolNix
+        Description: Open-source collection of CLI tools and a Qt-based GUI for creating, inspecting, editing, and manipulating Matroska (MKV) files without re-encoding. Includes mkvmerge, mkvextract, mkvinfo, and mkvpropedit, supporting multiplexing, track extraction, metadata editing, chapter management, and file splitting.
+        URL: https://mkvtoolnix.download
+        Tags: audio, media, video
+
+        Title: MakeMKV
+        Description: DVD, Blu-ray, and 4K UHD Blu-ray ripping tool that remuxes video into MKV containers without re-encoding, preserving original video and audio quality, HDR, chapter markers, and multiple audio and subtitle tracks. Supports AACS and BD+ decryption, full Blu-ray disc backups, selective track extraction, and direct media streaming. Provides both GUI and CLI interfaces for manual and automated workflows.
+        URL: https://www.makemkv.com
+        Tags: backup, media, video
+
+        Title: OBS Studio
+        Description: Open-source screen recording and live streaming software. Supports multiple video and audio sources, scene composition, hardware-accelerated encoding, audio mixing, filters, and plugins. Compatible with Wayland through PipeWire screen capture.
+        URL: https://obsproject.com
+        Tags: audio, media, streaming, video
+
+        Title: Spotatui
+        Description: Open-source music player written in Rust, available with both a terminal-based interface (TUI) and a desktop GUI. Supports Spotify, Qobuz, YouTube, Subsonic-compatible servers such as Navidrome, internet radio, and local audio files. Features unified playback queues across multiple sources, synchronized lyrics, real-time audio visualization, playlist synchronization, local listening history, customizable themes, keyboard shortcuts, and Lua plugins. Includes CLI controls and MCP integration for AI agents.
+        URL: https://github.com/largemodgames/spotatui
+        Tags: audio, media, player, streaming
 
         Title: Spotify
         Description: Music and podcast streaming service. Official client available via Snap and .deb packages. No official RPM support, but a maintained RPM package is provided by negativo17.org. A community-maintained Flatpak version is also available via Flathub.
@@ -296,6 +351,11 @@
         Description: Open-source CLI tool for transferring data across a wide range of protocols, including HTTP(S), FTP(S), SFTP, SCP, SMTP(S), MQTT, and more. Supports proxy chains, authentication (Basic, Bearer, Kerberos, etc.), DNS-over-HTTPS, TLS with mutual authentication, parallel transfers, rate limiting, and custom headers. Commonly used for scripting, API testing, and automation.
         URL: https://curl.se
         Tags: http, networking, transfer
+
+        Title: Iperf3
+        Description: Open-source CLI tool for measuring network performance between hosts. Supports TCP, UDP, and SCTP throughput testing, parallel streams, bidirectional testing, packet loss and jitter measurements, and JSON output.
+        URL: https://software.es.net/iperf
+        Tags: networking, sysadmin
 
         Title: Nmap
         Description: Open-source network scanner for mapping hosts and services. Supports TCP/UDP port scanning, OS detection, version detection, traceroute, scriptable service interrogation (NSE), and firewall evasion. Works on most platforms and can output to text, XML, JSON, or grepable formats. Commonly used for auditing, inventory, and debugging.
@@ -319,6 +379,11 @@
 
     Office and Productivity
 
+        Title: ArtCraft
+        Description: Open-source, local-first creative and office suite developed through clean-room reverse engineering of Adobe Creative Cloud, Microsoft Office, Figma, AutoCAD, and Pro Tools. Written from scratch in Rust as native desktop applications without Electron or WebViews. Includes tools for image editing, vector illustration, video editing, RAW photo processing, PDF management, motion graphics, 2D animation, desktop publishing, UI design, 3D texture painting, audio production, CAD, word processing, spreadsheets, and presentations. Supports automation and AI agent integration through CLI, JSON control channels, and MCP servers. Processes files locally without cloud dependencies or subscription requirements. Includes a unified launcher for installation and updates.
+        URL: https://getartcraft.com
+        Tags: audio, design, documents, image, office, pdf, photoshop, privacy, spreadsheets, vector, video
+
         Title: GLabels
         Description: Open-source label and barcode designer. Supports templates, custom layouts, barcodes, and data merge. Works with Dymo and other common label printers.
         URL: https://github.com/j-evins/glabels-gtk
@@ -334,6 +399,11 @@
         URL: https://www.libreoffice.org
         Tags: documents, office, pdf, spreadsheets
 
+        Title: MarkItDown
+        Description: Open-source CLI tool and Python library developed by Microsoft for converting PDF, Word, Excel, PowerPoint, HTML, EPUB, and other file formats to Markdown. Preserves document structure, including headings, tables, lists, and links. Designed for document processing, LLM workflows, and data extraction, with plugin support and MCP integration.
+        URL: https://github.com/microsoft/markitdown
+        Tags: ai, documents, markdown, pdf
+
         Title: MarkText
         Description: Open-source Markdown editor with a clean, distraction-free interface. Supports CommonMark and GitHub Flavored Markdown, math expressions (KaTeX), diagrams (Flowchart, Sequence, Gantt), front matter, and export to HTML/PDF. Includes image pasting, themes, and editing modes like Typewriter and Focus.
         URL: https://www.marktext.cc
@@ -348,6 +418,11 @@
         Description: Latvia-based, privacy-first, open-source office suite with no telemetry. Offers encryption and integrates with platforms like Nextcloud. Offers documents, spreadsheets, presentations, and PDFs. Great support for Microsoft Office Word documents, and Excel sheets. Modern, sleek and familiar user-interface.
         URL: https://www.onlyoffice.com
         Tags: documents, office, pdf, spreadsheets
+
+        Title: Remotely Save
+        Description: Source-available, privacy-oriented Obsidian plugin offering free synchronization of vaults across desktop and mobile devices as an alternative to Obsidian Sync. Supports S3-compatible storage, MinIO, WebDAV, Dropbox, and OneDrive, with optional end-to-end encryption (E2EE), automatic synchronization, and conflict detection.
+        URL: https://github.com/remotely-save/remotely-save
+        Tags: e2ee, privacy, sync
 
         Title: UltiMaker Cura
         Description: Open-source 3D printing slicer for converting 3D models into G-code for FDM printers. Supports standard printing profiles, custom settings, model transformation tools, and preview of print paths. Works with a wide range of printers.
@@ -404,10 +479,45 @@
 
     System Utilities
 
+        Title: Bat
+        Description: Open-source CLI alternative to cat written in Rust, featuring syntax highlighting, line numbering, Git integration, automatic paging, and customizable themes.
+        URL: https://github.com/sharkdp/bat
+        Tags: cli, code, shell
+
+        Title: Fd
+        Description: Open-source, high-performance CLI alternative to find written in Rust. Supports regular expressions, glob patterns, parallel command execution, and automatic exclusion of hidden files and .gitignore entries by default.
+        URL: https://github.com/sharkdp/fd
+        Tags: cli, search
+
+        Title: Fwupd
+        Description: Open-source firmware update daemon for Linux, providing firmware detection, management, and updates through the Linux Vendor Firmware Service (LVFS). Supports BIOS/UEFI, SSDs, Thunderbolt devices, and other supported hardware through CLI and desktop software center integration.
+        URL: https://fwupd.org
+        Tags: firmware, sysadmin
+
+        Title: GPU Burn
+        Description: Open-source CUDA-based stress testing tool for NVIDIA GPUs. Supports simultaneous multi-GPU testing, configurable VRAM utilization, single- and double-precision workloads, Tensor Core acceleration, and computational error detection. Useful for validating GPU stability, cooling, and power delivery under sustained computational load.
+        URL: https://github.com/wilicc/gpu-burn
+        Tags: gpu, sysadmin
+
         Title: PowerTOP
         Description: CLI tool to diagnose and reduce power consumption. Shows CPU C-states, wakeups, device power usage, and kernel/userland tunables. Interactive mode lets you toggle settings; `--auto-tune` applies recommended powersaving settings (temporary until reboot unless automated via a systemd oneshot service). Lets you cut idle draw without breaking services and can significantly reduce consumption on servers.
         URL: https://github.com/fenrus75/powertop
         Tags: power, sysinfo
+
+        Title: Ripgrep
+        Description: Open-source, high-performance CLI search tool written in Rust, designed for recursive regex-based text searches across files and directories. Automatically respects .gitignore rules and skips hidden and binary files by default. An alternative to grep, optimized for performance and large codebases.
+        URL: https://github.com/burntsushi/ripgrep
+        Tags: cli, search
+
+        Title: Ripgrep-all
+        Description: Open-source CLI search tool written in Rust, extending ripgrep with recursive regex-based content searches across PDFs, Office documents, e-books, SQLite databases, compressed archives, and media subtitles. Supports caching, custom file format adapters, and fzf integration.
+        URL: https://github.com/phiresky/ripgrep-all
+        Tags: search
+
+        Title: Tmux
+        Description: Open-source terminal multiplexer written in C. Supports multiple terminal sessions, windows, split panes, persistent sessions, and session sharing. Allows detaching and reattaching sessions without interrupting running processes, making it particularly useful for remote system administration over SSH.
+        URL: https://tmux.app
+        Tags: cli, ssh, sysadmin, terminal
 
     VPN
 
@@ -419,6 +529,11 @@
   🛢️ Server Tools
 
     AI
+
+        Title: Exo
+        Description: Open-source distributed LLM inference framework that combines multiple devices into a local AI cluster, enabling models larger than the memory capacity of a single device to run across multiple nodes. Features automatic node discovery, topology-aware model partitioning, tensor parallelism, MLX inference, and RDMA over Thunderbolt 5. Includes a web-based management dashboard and OpenAI-, Anthropic-, and Ollama-compatible APIs.
+        URL: https://github.com/exo-explore/exo
+        Tags: ai, inference, llm
 
         Title: Llama.cpp
         Description: Open-source, high-performance LLM inference engine written in C/C++ for running models locally with minimal dependencies. Supports quantized GGUF models, CPU and GPU acceleration across multiple backends, and includes CLI tools plus a built-in OpenAI-compatible server for self-hosted inference, embeddings, and local AI workflows.
@@ -444,6 +559,11 @@
         Description: Open-source autonomous AI agent platform that connects large language models to real-world actions through chat interfaces such as WhatsApp, Telegram, Discord, and Slack. Supports coding tasks, email and calendar management, and workflow automation by orchestrating LLM-driven tools and integrations. Supports installing additional AgentSkills from clawhub.io to extend functionality with new tools and integrations.
         URL: https://openclaw.ai
         Tags: ai, automation, code, llm, sysadmin
+
+        Title: Strata
+        Description: Open-source, LLM inference engine optimized for running large Mixture-of-Experts (MoE) models on consumer and enterprise hardware with limited VRAM. Utilizes dynamic expert offloading, quantization, and GPU memory optimization to run models exceeding available VRAM by utilizing system RAM. Supports NVIDIA, AMD, Intel, and Apple Silicon hardware, including multi-GPU configurations. Includes a desktop application, CLI, model management, hardware monitoring, and OpenAI- and Anthropic-compatible APIs for integration with coding assistants, AI agents, and third-party applications.
+        URL: https://stratallm.org
+        Tags: ai, inference, llm
 
         Title: VLLM
         Description: Open-source, high-throughput and memory-efficient LLM inference and serving engine designed for fast, cost-efficient deployment of large models. Supports continuous batching, OpenAI-compatible API serving, and acceleration across multiple hardware backends. Well suited for self-hosted inference, scalable API endpoints, and production AI workloads.
@@ -508,6 +628,16 @@
 
     DNS
 
+        Title: AdGuard Home
+        Description: Open-source, privacy-oriented network-wide DNS filtering and ad-blocking solution written in Go. An alternative to Pi-hole with native support for DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), and DNS-over-QUIC (DoQ). Features advertisement and tracker blocking, custom filtering rules, conditional forwarding, DNS rewrites, and per-client configuration through an integrated web interface.
+        URL: https://github.com/adguardteam/adguardhome
+        Tags: adblock, dns, doh, privacy, security
+
+        Title: BIND 9
+        Description: Open-source, industry-standard DNS server developed by the Internet Systems Consortium (ISC). Supports authoritative DNS, recursive resolution, DNSSEC, dynamic DNS updates, split-horizon DNS, zone transfers, response policy zones (RPZ), and TSIG authentication. Widely deployed across enterprise infrastructure, hosting providers, ISPs, and root and TLD DNS infrastructure.
+        URL: https://www.isc.org/bind
+        Tags: dns, infrastructure, networking, sysadmin
+
         Title: Cloudflared
         Description: DNS-over-HTTPS (DoH) proxy and lightweight DNS forwarder to encrypt DNS traffic from LAN devices. Often integrated with Pi-hole to provide encrypted upstream DNS while maintaining local network-level ad blocking. Can also be used as a tunnel agent that connects local services to Cloudflare’s network via outbound connections. Proxy requires no account, while tunneling requires Cloudflare login and domain setup.
         URL: https://github.com/cloudflare/cloudflared
@@ -518,7 +648,22 @@
         URL: https://pi-hole.net
         Tags: adblock, dns, lan, privacy
 
+        Title: PowerDNS
+        Description: Open-source DNS platform consisting of an authoritative DNS server, recursive resolver, and DNS load balancer (dnsdist). Supports DNSSEC, multiple database backends including PostgreSQL and MySQL, and a REST API for automated DNS zone management. Particularly suitable for hosting providers and API-driven DNS infrastructure.
+        URL: https://www.powerdns.com
+        Tags: automation, dns, infrastructure, networking, sysadmin
+
+        Title: Unbound
+        Description: Open-source, privacy-oriented recursive and caching DNS resolver developed by NLnet Labs. Supports DNSSEC validation, DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), QNAME minimization, conditional forwarding, and local DNS records. Enables independent DNS resolution directly through the DNS hierarchy without relying on third-party DNS resolvers.
+        URL: https://nlnetlabs.nl/projects/unbound
+        Tags: caching, dns, doh, privacy, security
+
     Database
+
+        Title: Etcd
+        Description: Open-source, distributed key-value datastore written in Go, designed for reliable configuration storage, service discovery, and coordination of distributed systems. Uses the Raft consensus algorithm to ensure strong consistency and high availability. Commonly used as the distributed configuration store for Kubernetes and Patroni.
+        URL: https://etcd.io
+        Tags: database, infrastructure, sysadmin
 
         Title: MariaDB
         Description: Open-source, multi-threaded relational database developed by Michael "Monty" Widenius, the original creator of MySQL, after its acquisition by Oracle. Released under the GPL, MariaDB supports ACID transactions, multiple storage engines, replication, encryption, and modern SQL features like CTEs, window functions, and JSON. Includes clustering via Galera and remains fully SQL-compliant.
@@ -530,6 +675,11 @@
         URL: https://www.mongodb.com
         Tags: document, index, nosql
 
+        Title: Patroni
+        Description: Open-source high availability framework for PostgreSQL written in Python. Provides automated failover, leader election, synchronous and asynchronous replication management, and cluster health monitoring. Supports etcd, Consul, ZooKeeper, and Kubernetes as distributed configuration stores, with REST API integration for load balancers such as HAProxy.
+        URL: https://github.com/patroni/patroni
+        Tags: automation, database, infrastructure, sysadmin
+
         Title: PostgreSQL
         Description: Open-source, SQL-compliant relational database with full ACID support. Features include MVCC, advanced indexing (GIN, GiST, BRIN), table partitioning, window functions, and CTEs. Supports stored procedures in multiple languages, JSONB for semi-structured data, full-text search, and hstore for key-value storage. Allows custom data types, extensions, and logical replication.
         URL: https://www.postgresql.org
@@ -540,10 +690,15 @@
         URL: https://ravendb.net
         Tags: document, index, nosql
 
-        Title: Reddis
+        Title: Redis
         Description: Open-source, in-memory data store designed for sub-millisecond latency. Redis supports key-value pairs and advanced data structures such as lists, sets, sorted sets, hashes, bitmaps, geospatial indexes, streams, and probabilistic types. Key features include persistence to disk, built-in replication, pub/sub messaging, and Lua scripting. It offers optional modules for full-text search, time-series, vector search, and JSON document storage. Commonly used for caching, session storage, message queues, and real-time analytics.
         URL: https://redis.io
         Tags: caching, document, index, nosql
+
+        Title: Valkey
+        Description: Open-source, high-performance in-memory key-value datastore and Redis-compatible fork maintained under the Linux Foundation. Designed for application caching, session storage, message queues, and real-time workloads. Supports replication, automatic failover through Valkey Sentinel, distributed clustering, Lua scripting, and optional on-disk persistence.
+        URL: https://valkey.io
+        Tags: caching, database
 
     Database Management
 
@@ -558,6 +713,23 @@
         Description: Open-source home automation platform focused on local control and privacy. Supports thousands of integrations with smart devices and services, enabling automation, dashboards, and voice control without reliance on cloud providers.
         URL: https://www.home-assistant.io
         Tags: home-automation, iot
+
+    Identity
+
+        Title: FreeIPA
+        Description: Open-source, centralized identity and authentication management platform for Linux and Unix infrastructure. Integrates 389 Directory Server (LDAP), MIT Kerberos, BIND DNS, Dogtag Certificate System, and SSSD. Provides centralized user and group management, single sign-on (SSO), host-based access control (HBAC), sudo policies, certificate management, multi-master replication, and Active Directory trust integration.
+        URL: https://www.freeipa.org
+        Tags: authentication, infrastructure, security, sso, sysadmin
+
+        Title: OpenLDAP
+        Description: Open-source implementation of the Lightweight Directory Access Protocol (LDAP), providing centralized directory services for users, groups, and organizational data. Supports TLS, SASL authentication, configurable schemas, granular access control, and multi-provider replication.
+        URL: https://www.openldap.org
+        Tags: authentication, infrastructure, security, sysadmin
+
+        Title: ZITADEL
+        Description: Open-source, self-hosted identity and access management (IAM) platform written in Go with a PostgreSQL backend. Supports OAuth 2.0, OpenID Connect (OIDC), SAML 2.0, single sign-on (SSO), MFA, passkeys, and identity federation. Features multi-tenancy, role-based access control (RBAC), centralized user management, audit logging, and API-driven automation.
+        URL: https://zitadel.com
+        Tags: authentication, security, sso
 
     Media
 
@@ -588,6 +760,11 @@
         URL: https://github.com/matrix-construct/construct
         Tags: e2ee, matrix, messaging, privacy
 
+        Title: Ergo
+        Description: Bouncer capabilities. Supports IRCv3, SASL authentication, TLS, persistent message history, multi-device synchronization, and the PROXY protocol. Designed for self-hosted IRC networks without requiring separate services or bouncers.
+        URL: https://github.com/ergochat/ergo
+        Tags: irc, messaging
+
         Title: Ntfy
         Description: Open-source, push notification server using simple HTTP pub/sub. Send notifications from scripts or REST API to mobile apps (Android, iOS) and desktop via the web interface. Supports message priorities, attachments, action buttons, tags, and emojis.
         URL: https://ntfy.sh
@@ -610,15 +787,35 @@
         URL: https://github.com/paulsorensen/cert-expiry-bot
         Tags: alerting, automation, monitoring, ssl, sysadmin
 
+        Title: CoreBit
+        Description: Self-hosted network monitoring and topology management platform with automatic network discovery, dynamic topology maps, real-time bandwidth monitoring, alerting, and automated configuration backups. Supports SNMP, MikroTik RouterOS, UniFi, Prometheus, Proxmox VE, VMware vSphere, and Redfish. Runs entirely on-premises without cloud dependencies, with optional telemetry and AI-assisted network diagnostics.
+        URL: https://corebit.network
+        Tags: alerting, dashboard, infrastructure, monitoring, networking, sysadmin
+
         Title: Grafana
         Description: Open-source platform for visualizing and correlating time-series data. While often referred to as a monitoring solution, Grafana itself does not collect data. It connects to external sources like Prometheus, Loki, InfluxDB, and Elasticsearch to display metrics, logs, and events in customizable dashboards. Includes powerful alerting, annotations, and user access control. Widely used as the visualization layer in modern observability stacks.
         URL: https://grafana.com/oss/grafana
         Tags: alerting, dashboard, infrastructure, monitoring, sysadmin
 
+        Title: Grafana Alloy
+        Description: Open-source observability data collector based on OpenTelemetry, developed by Grafana Labs. Collects, processes, and forwards metrics, logs, traces, and profiles. Integrates with Prometheus, Loki, Tempo, and OpenTelemetry-compatible backends.
+        URL: https://github.com/grafana/alloy
+        Tags: infrastructure, monitoring, sysadmin
+
+        Title: Grafana Loki
+        Description: Open-source, horizontally scalable log aggregation system developed by Grafana Labs. Indexes log labels rather than full log contents, reducing storage and indexing overhead. Supports LogQL queries, object storage, multi-tenancy, and integration with Grafana and Prometheus.
+        URL: https://github.com/grafana/loki
+        Tags: infrastructure, monitoring, sysadmin
+
         Title: Prometheus
         Description: Open-source monitoring and alerting toolkit originally developed at SoundCloud and now a graduated project under the Cloud Native Computing Foundation. It collects time series metrics via a pull model, supports powerful queries with PromQL, and integrates with service discovery. Includes Alertmanager for alerting and pairs well with Grafana for visualization.
         URL: https://prometheus.io
         Tags: alerting, dashboard, infrastructure, monitoring, sysadmin
+
+        Title: Smartmontools
+        Description: Open-source disk health monitoring and diagnostic toolkit for HDDs, SSDs, and NVMe drives using S.M.A.R.T. Includes smartctl for drive diagnostics and self-tests, and smartd for continuous health monitoring, automated testing, and failure notifications.
+        URL: https://www.smartmontools.org
+        Tags: monitoring, storage, sysadmin
 
         Title: Uptime Kuma
         Description: Open-source monitoring tool with a modern web UI. It supports monitoring of HTTP(s), TCP, ICMP (ping), DNS, keyword and JSON responses, Steam game servers, Docker containers, and more. Features include customizable notifications (via Telegram, Discord, email, and over 90 services), multiple status pages, SSL certificate monitoring, and 2FA support. Easy to deploy via Docker or Node.js, it's ideal for home labs and private servers.
@@ -629,6 +826,35 @@
         Description: Latvia-based, open-source, monitoring solution for networks, servers, virtual machines, containers, IoT, applications, and cloud services. Offers real-time metrics collection, alerting, customizable dashboards, historical data analysis, and automated remediation. Scalable and extensible, with support for agent-based and agentless monitoring, SNMP, IPMI, JMX, and various APIs. Widely used in enterprise and infrastructure environments.
         URL: https://www.zabbix.com
         Tags: alerting, dashboard, infrastructure, monitoring, sysadmin
+
+    Security
+
+        Title: ARTEX
+        Description: Open-source, self-hosted AI-powered penetration testing platform built in Go with a Next.js web interface and PostgreSQL backend. Utilizes autonomous multi-agent orchestration for security assessments, vulnerability discovery, reconnaissance, and validation of findings. Includes network traffic recording, an integrated MITM proxy, browser integration, asset mapping, and evidence-based reporting. Supports configurable testing scopes, human-in-the-loop approvals, execution budgets, and isolated agent environments. Model-agnostic with support for Anthropic and OpenAI-compatible APIs and local inference through Ollama, enabling fully local operation without cloud-based AI dependencies. Community-maintained continuation of the original ARTEX project, licensed under AGPL-3.0.
+        URL: https://github.com/baarai/artex
+        Tags: ai, automation, llm, networking, pentest, security
+
+        Title: CrowdSec
+        Description: Open-source, collaborative intrusion detection and prevention system (IDS/IPS) written in Go. Combines behavior-based log analysis, configurable detection scenarios, automated IP bans, community-driven threat intelligence, and WAF capabilities. Supports centralized remediation through firewall, web server, and reverse proxy integrations. The Security Engine is free, while the free Community plan provides access to the community blocklist, three additional blocklists, and basic security analytics through the CrowdSec Console.
+        URL: https://github.com/crowdsecurity/crowdsec
+        Tags: automation, monitoring, networking, security, sysadmin
+
+        Title: Fail2ban
+        Description: Open-source intrusion prevention software written in Python. Monitors service logs for brute-force attacks, repeated authentication failures, and other malicious activity, automatically banning offending IP addresses through firewall rules. Supports configurable filters, jails, ban durations, and custom actions, with integrations for SSH, Apache, Nginx, and other network services.
+        URL: https://github.com/fail2ban/fail2ban
+        Tags: automation, monitoring, networking, security, sysadmin
+
+    Storage
+
+        Title: Ceph
+        Description: Open-source distributed storage platform providing block storage (RBD), object storage (S3-compatible RGW), and distributed file storage (CephFS). Features automatic data replication, erasure coding, self-healing, and horizontal scaling without a single point of failure in redundant deployments. Widely used in Proxmox, OpenStack, and Kubernetes environments.
+        URL: https://ceph.io
+        Tags: infrastructure, s3, storage, virtualization
+
+        Title: OpenZFS
+        Description: Open-source copy-on-write filesystem and integrated volume manager designed for data integrity and scalable storage. Supports pooled storage, mirrored vdevs, RAIDZ, snapshots, clones, native encryption, compression, deduplication, and incremental replication through ZFS send/receive. Provides end-to-end checksumming, data scrubbing, and automatic repair when redundancy is available.
+        URL: https://openzfs.org
+        Tags: deduplication, snapshots, storage, zfs
 
     System Management
 
@@ -642,7 +868,17 @@
         URL: https://github.com/ocristopfer/cockpit-sensors
         Tags: cockpit, monitoring, sensors
 
+        Title: NetBox
+        Description: Open-source, self-hosted infrastructure management platform serving as a centralized source of truth (SoT) for network and data center infrastructure. Combines IP Address Management (IPAM) and Data Center Infrastructure Management (DCIM) for documenting sites, racks, devices, virtual machines, cabling, IP addresses, VLANs, and network circuits. Provides REST and GraphQL APIs, configuration templating, and plugin support, making it a foundation for infrastructure automation and configuration management.
+        URL: https://github.com/netbox-community/netbox
+        Tags: automation, infrastructure, networking, sysadmin
+
     VPN
+
+        Title: Headscale
+        Description: Open-source, self-hosted implementation of the Tailscale control server written in Go. Enables private WireGuard-based mesh networks using standard Tailscale clients without relying on Tailscale's hosted control plane. Supports subnet routing, exit nodes, ACLs, MagicDNS, and OIDC authentication.
+        URL: https://github.com/juanfont/headscale
+        Tags: encryption, networking, privacy, vpn
 
         Title: NetBird
         Description: Open-source, WireGuard-based VPN platform combining Zero Trust Network Access with peer-to-peer overlay networking. Supports NAT traversal, granular access control, identity provider integration, and MFA. Designed for simplicity, cross-platform compatibility, and ease of self-hosting under a permissive BSD-3 license.
@@ -666,6 +902,16 @@
         URL: https://libvirt.org
         Tags: emulation, kvm, virtualization, vm
 
+        Title: OKD
+        Description: Open-source, community-driven Kubernetes platform closely related to Red Hat OpenShift. Provides container orchestration, automated application deployments, integrated image registry, software-defined networking, persistent storage management, Operators, and centralized cluster administration. Supports KVM-based virtual machines and live migration through KubeVirt, distributed storage through Ceph, and backup and disaster recovery through OADP and Velero. Designed for bare-metal, virtualized, cloud, and hybrid infrastructure.
+        URL: https://okd.io
+        Tags: automation, containers, devops, infrastructure, kubernetes, networking, orchestration, storage, virtualization
+
+        Title: Proxmox Datacenter Manager
+        Description: Open-source centralized management platform for multiple Proxmox VE clusters, standalone nodes, and Proxmox Backup Server instances. Written in Rust, it provides a unified web interface for infrastructure monitoring, resource management, cross-cluster VM migration, and centralized updates without requiring nodes to belong to the same cluster.
+        URL: https://www.proxmox.com/en/products/proxmox-datacenter-manager/overview
+        Tags: infrastructure, monitoring, sysadmin, virtualization
+
         Title: QEMU
         Description: User-space emulator and virtualizer that provides full-system emulation. When paired with KVM - a Linux kernel module that enables hardware-assisted virtualization, QEMU can run VMs with near-native performance by executing code directly on the host CPU. Commonly used with libvirt, which provides an abstraction layer and management tools for virtual environments.
         URL: https://www.qemu.org
@@ -678,10 +924,25 @@
 
     Web & Proxy
 
+        Title: Apache HTTP Server
+        Description: Open-source, modular HTTP web server developed by the Apache Software Foundation. Supports HTTP/2, TLS, virtual hosts, reverse proxying, load balancing, URL rewriting, CGI, FastCGI, and PHP-FPM integration. Features an extensive module ecosystem, granular access control, and flexible configuration for hosting static and dynamic web applications.
+        URL: https://httpd.apache.org
+        Tags: proxy, webserver
+
         Title: Caddy
         Description: Open-source web server, reverse proxy, and load balancer with automatic HTTPS and modern TLS defaults out of the box. Designed for simplicity and security, Caddy automatically provisions and renews TLS certificates using Let's Encrypt or internal CAs. It supports HTTP, FastCGI, gRPC, WebSockets, and dynamic upstreams. Features include configuration via Caddyfile or JSON API, extensible middleware, request matching, and rate limiting. Especially well-suited for individuals or teams who want secure-by-default deployments with minimal configuration overhead.
         URL: https://caddyserver.com
         Tags: http, loadbalancer, proxy, tls, webserver
+
+        Title: HAProxy
+        Description: Open-source, high-performance reverse proxy and load balancer designed for high availability and large-scale infrastructure. Supports Layer 4 and Layer 7 load balancing, automatic backend failover, protocol-specific health checks, TLS termination and passthrough, ACL-based routing, rate limiting, session persistence, and Lua scripting. Supports virtually any TCP-based service, including PostgreSQL, MySQL, Redis, and HTTP/HTTPS. Can be combined with Keepalived for VRRP-based high availability and automatic virtual IP (VIP) failover.
+        URL: https://www.haproxy.org
+        Tags: infrastructure, loadbalancing, networking, proxy, sysadmin
+
+        Title: Keepalived
+        Description: Open-source high availability and load balancing daemon for Linux, written in C. Implements VRRP for automatic virtual IP (VIP) failover between redundant nodes and supports Layer 4 load balancing through IPVS, health checks, priority-based failover, and custom health-check scripts. Commonly deployed alongside HAProxy to eliminate single points of failure at the proxy layer.
+        URL: https://www.keepalived.org
+        Tags: infrastructure, loadbalancing, networking, sysadmin
 
         Title: NGINX
         Description: Open-source, high-performance HTTP server, reverse proxy, IMAP/POP3/SMTP proxy, and load balancer. Known for exceptional stability and low resource use, with a modular architecture and asynchronous design. Supports static file serving, FastCGI, TLS/SSL, HTTP/2 and HTTP/3, virtual hosts, caching, rate limiting, geolocation, and scripting via njs or embedded Perl. The most widely used web server globally.
@@ -701,6 +962,11 @@
         Description: Open-source partition editor for managing disks via a graphical interface. Supports creating, deleting, resizing, and cloning partitions across many filesystems including ext4, btrfs, xfs, and NTFS. Often used from a live USB in rescue scenarios. Includes `dd`, enabling full disk restoration or duplication in critical scenarios.
         URL: https://gparted.org
         Tags: liveusb, partition, rescue
+
+        Title: Memtest86+
+        Description: Open-source, standalone memory diagnostic tool for detecting RAM errors and system instability. Performs extensive memory tests independently of the installed operating system. Supports booting directly from USB or through compatible bootloaders on BIOS and UEFI systems.
+        URL: https://memtest.org
+        Tags: boot, liveusb, rescue
 
         Title: Rescatux
         Description: Open-source Debian-based live USB with a GUI wizard (Rescapp) for repairing Linux and Windows systems. Supports GRUB1/2 restore, MBR and EFI boot repair, UEFI entry creation, Windows password reset, sudoers regeneration, and filesystem checks. Includes GPT repair tools and GParted, TestDisk, and PhotoRec. Designed to guide less technical users through common rescue tasks.
@@ -740,6 +1006,16 @@
         Description: Open-source, cutting-edge, backed by Red Hat, and acts as upstream for RHEL. New technologies like SELinux, systemd, Wayland, and PipeWire land in Fedora first. Shares many core developers with Red Hat. Ships every 6 months with a 13-month lifecycle. KDE Plasma offers a modern, highly customizable desktop unlike the locked-down feel of GNOME. A perfect daily driver combining fast updates, solid stability, and strong community support. Fedora also offers excellent hardware support, especially for older MacBook Pros and wireless adapters.
         URL: https://fedoraproject.org/kde
         Tags: desktop, kde, rhel, rpm
+
+        Title: NixOS
+        Description: Open-source Linux distribution built around the Nix package manager, using declarative configuration for reproducible system deployments. Manages packages, services, and system settings through configuration files, supporting atomic upgrades, system rollbacks, isolated package environments, and multiple package versions.
+        URL: https://nixos.org
+        Tags: config, desktop, server
+
+        Title: Omarchy
+        Description: Open-source, opinionated Arch Linux-based desktop distribution developed by David Heinemeier Hansson (DHH). Built around Hyprland and Wayland with a preconfigured keyboard-driven environment, integrated development tools, AI coding agents, unified themes, and curated applications. Combines the flexibility of Arch Linux with a ready-to-use desktop environment.
+        URL: https://omarchy.org
+        Tags: ai, arch, desktop, pacman, rolling
 
     Lightweight
 
@@ -814,10 +1090,20 @@
         URL: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
         Tags: apt, containers, debian, infrastructure, kvm, lxc, virtualization, vm
 
+        Title: Talos Linux
+        Description: Open-source, minimal, immutable Linux distribution designed specifically for Kubernetes. Managed entirely through an authenticated API using declarative configuration, without SSH, an interactive shell, or a traditional package manager. Designed for secure, reproducible Kubernetes deployments across bare-metal, virtualized, and cloud infrastructure.
+        URL: https://www.talos.dev
+        Tags: containers, infrastructure, kubernetes, orchestration, security, server
+
         Title: TrueNAS Community Edition
         Description: Open-source NAS and storage platform based on Debian Linux and built around OpenZFS. Tailored for home and SMB environments, it supports advanced RAID configurations, snapshots, replication, and encrypted remote backups. Offers a modern web UI, SMB/NFS/iSCSI services, virtual machines via KVM, LXC containers, and built-in application deployment through Docker and Docker Compose.
         URL: https://www.truenas.com/truenas-scale
         Tags: apt, containers, debian, docker, kvm, nas, networking, orchestration, storage, virtualization, vm
+
+        Title: VergeOS
+        Description: Commercial Linux-based infrastructure platform combining QEMU/KVM virtualization, distributed software-defined storage, and virtual networking into a unified operating system. Supports clustering, high availability, live migration, global deduplication, snapshots, replication, multi-tenancy, and disaster recovery through a centralized management interface. Designed as a bare-metal alternative to VMware vSphere, Nutanix, and Proxmox VE.
+        URL: https://www.verge.io
+        Tags: deduplication, infrastructure, kvm, networking, snapshots, storage, virtualization, vm
 
     Unix-like
 

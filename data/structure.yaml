@@ -78,6 +78,12 @@
       order:
     - name: AI
       order:
+    - name: Security
+      order:
+    - name: Storage
+      order:
+    - name: Identity
+      order:
 💿 Distributions:
   order: 4
   categories:
